@@ -1,0 +1,1 @@
+# SNPgwas_gs
